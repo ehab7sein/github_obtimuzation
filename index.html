@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub Dashboard Theme</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-theme="dark">
+    <div class="layout">
+      <aside class="sidebar card">
+        <div class="logo-row">
+          <div class="logo-dot"></div>
+          <strong>GitHub</strong>
+        </div>
+        <nav>
+          <a class="nav-item active" href="#">Overview</a>
+          <a class="nav-item" href="#">Repositories</a>
+          <a class="nav-item" href="#">Pull Requests</a>
+          <a class="nav-item" href="#">Issues</a>
+          <a class="nav-item" href="#">Actions</a>
+        </nav>
+      </aside>
+
+      <main class="content">
+        <header class="topbar card">
+          <h1>Dashboard</h1>
+          <button id="theme-toggle" class="btn" type="button" aria-label="Toggle theme">
+            Toggle theme
+          </button>
+        </header>
+
+        <section class="grid">
+          <article class="card metric">
+            <p class="label">Open Pull Requests</p>
+            <p class="value">17</p>
+          </article>
+          <article class="card metric">
+            <p class="label">Open Issues</p>
+            <p class="value">42</p>
+          </article>
+          <article class="card metric">
+            <p class="label">CI Success Rate</p>
+            <p class="value">98%</p>
+          </article>
+
+          <article class="card table-card">
+            <h2>Recent Activity</h2>
+            <table>
+              <thead>
+                <tr><th>Repository</th><th>Status</th><th>Updated</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>frontend-app</td><td><span class="status ok">Passing</span></td><td>2h ago</td></tr>
+                <tr><td>api-service</td><td><span class="status warn">Review</span></td><td>5h ago</td></tr>
+                <tr><td>docs</td><td><span class="status ok">Passing</span></td><td>1d ago</td></tr>
+              </tbody>
+            </table>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
